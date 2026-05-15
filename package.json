@@ -1,0 +1,12 @@
+{
+  "name": "scenario_4",
+  "version": "1.0.0",
+  "description": "matrix testing",
+  "license": "ISC",
+  "author": "Bhawya",
+  "type": "commonjs",
+  "main": "app.js",
+  "scripts": {
+    "test": "node test.js"
+  }
+}
